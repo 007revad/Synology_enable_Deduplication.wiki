@@ -46,8 +46,8 @@
 | RS2423+ | V1000 | no | yes | yes |
 | RS2423RP+ | V1000 | no | yes | yes |
 | RS2821RP+ | V1000 | no | yes | yes |
-| RS3617RPxs | Bromolow | no | yes | yes |
-| RS3617xs | Bromolow | no | yes | yes | model |
+| RS3617RPxs | Broadwellnk | no | yes | yes |
+| RS3617xs+ | Broadwellnk | no | yes | yes |
 | RS3618xs | Broadwell | no | yes | yes |
 | RS3621RPxs | Broadwellnk | yes | yes | yes |
 | RS3621xs+ | Broadwellnk | yes | yes | yes |
