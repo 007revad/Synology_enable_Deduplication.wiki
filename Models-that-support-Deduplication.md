@@ -2,50 +2,50 @@
 
 | Model | CPU Arch | DSM 7.1 | DSM 7.2 | DSM 7.2.1 | Notes |
 |-------|----------|---------|---------|-----------|-------|
-| DS220+ |  | no | no | yes |
-| DS224+ |  | no | no | yes |
-| DS420+ |  | no | no | yes |
-| DS423+ |  | no | no | yes |
-| DS720+ |  | no | no | yes |
-| DS723+ |  | no | no | yes |
-| DS920+ |  | no | no | yes |
-| DS923+ |  | no | no | yes |
-| DS1520+ |  | no | no | yes |
-| DS1522+ |  | no | no | yes |
-| DS1621+ |  | no | yes | yes |
-| DS1621xs+ |  | no | yes | yes |
-| DS1821+ |  | no | yes | yes |
-| DS1823xs+ |  | no | yes | yes |
-| DS2422+ |  | no | yes | yes |
-| DS3018xs |  | no | yes | yes |
-| DS3617xs |  | no | yes | yes |
-| DS3617xsII |  | no | yes | yes |
-| DS3622xs+ |  | no | yes | yes |
+| DS220+ | Geminilake | no | no | yes |
+| DS224+ | Geminilake | no | no | yes |
+| DS420+ | Geminilake | no | no | yes |
+| DS423+ | Geminilake | no | no | yes |
+| DS720+ | Geminilake | no | no | yes |
+| DS723+ | R1000 | no | no | yes |
+| DS920+ | Geminilake | no | no | yes |
+| DS923+ | R1000 | no | no | yes |
+| DS1520+ | Geminilake | no | no | yes |
+| DS1522+ | R1000 | no | no | yes |
+| DS1621+ | V1000 | no | yes | yes |
+| DS1621xs+ | Broadwellnk | no | yes | yes |
+| DS1821+ | V1000 | no | yes | yes |
+| DS1823xs+ | V1000 | no | yes | yes |
+| DS2422+ | V1000 | no | yes | yes |
+| DS3018xs | Broadwellnk | no | yes | yes |
+| DS3617xs | Broadwell | no | yes | yes |
+| DS3617xsII | Broadwell | no | yes | yes |
+| DS3622xs+ | Broadwellnk | no | yes | yes |
 | | | | |
-| DVA1622 |  | no | no | yes |
+| DVA1622 | Geminilake | no | no | yes |
 | | | | |
-| FS1018 |  | no | yes | yes |
-| FS2017 |  | no | yes | yes |
-| FS2500 |  | no | yes | yes |
-| FS3400 |  | no | yes | yes |
-| FS3410 |  | no | yes | yes |
-| FS3600 |  | no | yes | yes |
-| FS6400 |  | no | yes | yes |
+| FS1018 | Broadwellnk | no | yes | yes |
+| FS2017 | Broadwell | no | yes | yes |
+| FS2500 | V1000 | no | yes | yes |
+| FS3400 | Broadwell | no | yes | yes |
+| FS3410 | Broadwellnkv2 | no | yes | yes |
+| FS3600 | Broadwellnk | no | yes | yes |
+| FS6400 | Purely | no | yes | yes |
 | | | | |
-| HD6500 |  | yes | yes | yes |
+| HD6500 | Purley | yes | yes | yes |
 | | | | |
-| RS422+ |  | no | no | yes |
-| RS822+ |  | no | yes | yes |
-| RS822RP+ |  | no | yes | yes |
-| RS1221+ |  | no | yes | yes |
-| RS1221RP+ |  | no | yes | yes |
+| RS422+ | V1000 | no | no | yes |
+| RS822+ | V1000 | no | yes | yes |
+| RS822RP+ | V1000 | no | yes | yes |
+| RS1221+ | V1000 | no | yes | yes |
+| RS1221RP+ | V1000 | no | yes | yes |
 | RS1618xs |  | yes | no | no |
 | RS1619xs+ |  | no | yes | yes |
-| RS2421+ |  | no | yes | yes |
-| RS2421RP+ |  | no | yes | yes |
-| RS2423+ |  | no | yes | yes |
-| RS2423RP+ |  | no | yes | yes |
-| RS2821RP+ |  | no | yes | yes |
+| RS2421+ | V1000 | no | yes | yes |
+| RS2421RP+ | V1000 | no | yes | yes |
+| RS2423+ | V1000 | no | yes | yes |
+| RS2423RP+ | V1000 | no | yes | yes |
+| RS2821RP+ | V1000 | no | yes | yes |
 | RS3617RPxs |  | no | yes | yes |
 | RS3617xs+ |  | no | yes | yes |
 | RS3618xs |  | no | yes | yes |
@@ -55,10 +55,10 @@
 | RS4021xs+ |  | yes | yes | yes |
 | RS18017xs+ |  | no | yes | yes |
 | | | | |
-| SA3400 |  | no | yes | yes |
-| SA3410 |  | yes | yes | yes |
-| SA3600 |  | no | yes | yes |
-| SA3610 |  | yes | yes | yes |
-| SA6400 |  | yes | yes | yes |
+| SA3400 | Broadwellnk | no | yes | yes |
+| SA3410 | Broadwellnkv2 | yes | yes | yes |
+| SA3600 | Broadwellnk | no | yes | yes |
+| SA3610 | Broadwellnkv2 | yes | yes | yes |
+| SA6400 | Epyc7002 | yes | yes | yes |
 
 <br>
