@@ -40,20 +40,20 @@
 | RS1221+ | V1000 | no | yes | yes |
 | RS1221RP+ | V1000 | no | yes | yes |
 | RS1618xs |  | yes | no | no |
-| RS1619xs+ |  | no | yes | yes |
+| RS1619xs+ | Broadwellnk | no | yes | yes |
 | RS2421+ | V1000 | no | yes | yes |
 | RS2421RP+ | V1000 | no | yes | yes |
 | RS2423+ | V1000 | no | yes | yes |
 | RS2423RP+ | V1000 | no | yes | yes |
 | RS2821RP+ | V1000 | no | yes | yes |
-| RS3617RPxs |  | no | yes | yes |
-| RS3617xs+ |  | no | yes | yes |
-| RS3618xs |  | no | yes | yes |
-| RS3621RPxs |  | yes | yes | yes |
-| RS3621xs+ |  | yes | yes | yes |
-| RS4017xs+ |  | no | yes | yes |
-| RS4021xs+ |  | yes | yes | yes |
-| RS18017xs+ |  | no | yes | yes |
+| RS3617RPxs | Bromolow | no | yes | yes |
+| RS3617xs | Bromolow | no | yes | yes | model |
+| RS3618xs | Broadwell | no | yes | yes |
+| RS3621RPxs | Broadwellnk | yes | yes | yes |
+| RS3621xs+ | Broadwellnk | yes | yes | yes |
+| RS4017xs+ | Broadwell | no | yes | yes |
+| RS4021xs+ | Broadwellnk | yes | yes | yes |
+| RS18017xs+ | Broadwell | no | yes | yes |
 | | | | |
 | SA3400 | Broadwellnk | no | yes | yes |
 | SA3410 | Broadwellnkv2 | yes | yes | yes |
