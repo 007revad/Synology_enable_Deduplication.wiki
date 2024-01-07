@@ -1,4 +1,4 @@
-### Synology models that support Btrfs Deduplication
+### Synology models that unofficially support Btrfs Deduplication
 
 | Model | CPU Arch | DSM 7.1 | DSM 7.2 | DSM 7.2.1 | Notes |
 |-------|----------|---------|---------|-----------|-------|
