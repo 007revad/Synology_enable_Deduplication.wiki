@@ -1,4 +1,4 @@
-### Models that don't support Btrfs Data Deduplication in DSM 7.2.1, 7.2 and 7.1.1
+### Models that don't support btrfs data deduplication in DSM 7.2.1, 7.2 and 7.1.1
 
 Any Synology that does **_NOT_** have one of the following CPU package architectures do _**NOT**_ support Btrfs Deduplication
 
