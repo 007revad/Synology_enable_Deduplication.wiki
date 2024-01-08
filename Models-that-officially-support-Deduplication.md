@@ -34,7 +34,7 @@ https://kb.synology.com/en-br/DSM/tutorial/Configure_snapshot_replication_and_da
 
 ***
 
-### Undocumented models that support deduplication
+### Undocumented models that support data deduplication
 
 DiskStation models that support Tiny Btrfs Data Deduplication in DSM 7.2.1
 
