@@ -1,4 +1,4 @@
-### Synology models that officially support btrfs data deduplication
+### Synology models that officially support data deduplication
 
 https://kb.synology.com/en-br/DSM/tutorial/Which_models_support_data_deduplication
 
